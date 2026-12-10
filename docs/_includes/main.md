@@ -21,7 +21,7 @@
 
 <h2 class="text-center all-gigs">Most of our gigs are on the Third Friday Of The Month</h2>
 
-**Exceptions for 2026: 25th September 2026**
+(Exceptions for 2027: 14th May 2027)
 {: class="text-center"}
 
 {% capture upcoming-events %}{% include upcoming-events.md %}{% endcapture %}
